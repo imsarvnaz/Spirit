@@ -1,0 +1,102 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &3806197481471249686
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 1522903373375925230, guid: d0708c97e22b24d4fb71bb6118172617, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 011df1e75efdfea43b534fe704352ce7, type: 2}
+    - target: {fileID: 1712752548052224890, guid: d0708c97e22b24d4fb71bb6118172617, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1712752548052224890, guid: d0708c97e22b24d4fb71bb6118172617, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1712752548052224890, guid: d0708c97e22b24d4fb71bb6118172617, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1712752548052224890, guid: d0708c97e22b24d4fb71bb6118172617, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1712752548052224890, guid: d0708c97e22b24d4fb71bb6118172617, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1712752548052224890, guid: d0708c97e22b24d4fb71bb6118172617, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1712752548052224890, guid: d0708c97e22b24d4fb71bb6118172617, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1712752548052224890, guid: d0708c97e22b24d4fb71bb6118172617, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1712752548052224890, guid: d0708c97e22b24d4fb71bb6118172617, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1712752548052224890, guid: d0708c97e22b24d4fb71bb6118172617, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6771372079390235757, guid: d0708c97e22b24d4fb71bb6118172617, type: 3}
+      propertyPath: m_IsTrigger
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6925210630373331003, guid: d0708c97e22b24d4fb71bb6118172617, type: 3}
+      propertyPath: m_Name
+      value: Ghost_Stone
+      objectReference: {fileID: 0}
+    - target: {fileID: 6925210630373331003, guid: d0708c97e22b24d4fb71bb6118172617, type: 3}
+      propertyPath: m_TagString
+      value: stone
+      objectReference: {fileID: 0}
+    - target: {fileID: 7177848762729924917, guid: d0708c97e22b24d4fb71bb6118172617, type: 3}
+      propertyPath: m_IsKinematic
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 6925210630373331003, guid: d0708c97e22b24d4fb71bb6118172617, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: -5659194569014854555}
+  m_SourcePrefab: {fileID: 100100000, guid: d0708c97e22b24d4fb71bb6118172617, type: 3}
+--- !u!1 &6109447432133532973 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6925210630373331003, guid: d0708c97e22b24d4fb71bb6118172617, type: 3}
+  m_PrefabInstance: {fileID: 3806197481471249686}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &-5659194569014854555
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6109447432133532973}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 371462f1ffd615540a06348dd228a792, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  smallStonePrefab: {fileID: 6109447432133532973}
+  scaleMultiplier: 0.66
+  speedMultiplier: 1.2
+  fallbackSpeed: 2
+  spawnOffset: 0.2
+  lifetime: 5
+  stopDistance: 0.1
